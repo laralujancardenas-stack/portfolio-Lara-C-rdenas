@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lara Cárdenas – Proyectos</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@500;700&family=Permanent+Marker&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:inherit}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:28px}
+.tile{background:#0A0A0A;display:flex;flex-direction:column;position:relative}
+.tile img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}
+.hint{display:none}
+@media (hover:hover){.hint{display:block}.tile img{filter:grayscale(1) contrast(1.3) sepia(1) hue-rotate(285deg) saturate(5);transition:filter .25s}.tile::before{content:"";position:absolute;left:0;right:0;top:0;aspect-ratio:4/5;background-image:radial-gradient(#0A0A0A 30%,transparent 32%);background-size:7px 7px;mix-blend-mode:multiply;opacity:.45;pointer-events:none;z-index:1;transition:opacity .25s}.tile:hover img{filter:none}.tile:hover::before{opacity:0}}
+.cap{padding:16px 18px 20px;display:flex;flex-direction:column;gap:6px}
+.cap b{font-family:'Anton',Impact,sans-serif;font-weight:400;font-size:28px;letter-spacing:0.04em;text-transform:uppercase;color:#FF3EA5;line-height:1.1}
+.cap span{font-size:13px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:#FFFFFF}
+</style>
+<style>
+a{text-decoration:none}
+a.tile{color:inherit}
+a:focus-visible,video:focus-visible{outline:3px solid #1F2BFF;outline-offset:3px}
+</style>
+</head>
+<body>
+<div style="width: 100%; min-height: 100vh; background: #FFE4EF; color: #0A0A0A; font-family: 'Inter', Arial, sans-serif; padding: clamp(24px, 4vw, 56px); box-sizing: border-box; display: flex; flex-direction: column; gap: 40px; position: relative; overflow: hidden; isolation: isolate">
+<div aria-hidden="true" style="position: absolute; z-index: -1; top: 40px; right: -60px; font-family: 'Anton', Impact, sans-serif; font-size: clamp(480px, 60vw, 900px); line-height: 0.8; color: #1F2BFF; mix-blend-mode: multiply; pointer-events: none">P</div>
+<div style="position: absolute; top: 0; right: 0; width: 180px; height: 180px; background-color: #FFFFFF; background-image: radial-gradient(#0A0A0A 28%, transparent 30%); background-size: 26px 26px"></div>
+<div style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; font-weight: 700; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; position: relative; padding-right: 200px">
+<span>Lara Cárdenas · Portfolio ’26</span>
+<span style="display: flex; gap: 24px"><a href="index.html">Inicio</a><a href="sobre-mi.html">Sobre mí</a><a href="proyectos.html" style="border-bottom: 3px solid #0A0A0A">Proyectos</a><a href="contacto.html">Contacto</a></span>
+</div>
+<div style="display: flex; align-items: flex-end; flex-wrap: wrap; gap: 24px">
+<h1 style="margin: 0; font-family: 'Anton', Impact, sans-serif; font-weight: 400; font-size: clamp(72px, 13vw, 210px); line-height: 0.88; text-transform: uppercase">Proyectos</h1>
+<div style="position: relative; margin-bottom: 12px"><div style="background: #1F2BFF; color: #FFFFFF; font-family: 'Anton', Impact, sans-serif; font-size: clamp(20px, 2.2vw, 30px); letter-spacing: 0.08em; text-transform: uppercase; padding: 10px 18px; transform: rotate(-3deg)">11 piezas</div><svg viewBox="0 0 200 80" preserveAspectRatio="none" aria-hidden="true" style="position: absolute; left: -14px; top: -14px; width: calc(100% + 28px); height: calc(100% + 28px); overflow: visible; pointer-events: none"><path d="M12 38 C14 10, 150 2, 188 22 C206 40, 150 76, 60 72 C16 68, 2 52, 20 26" fill="none" stroke="#FFE600" stroke-width="5" stroke-linecap="round" vector-effect="non-scaling-stroke"></path></svg></div>
+</div>
+<div class="hint" style="font-family: 'Permanent Marker', cursive; font-size: 24px; transform: rotate(-2deg); margin-bottom: -16px">pasá el mouse y se colorea ↓</div>
+<div class="grid">
+<a class="tile" href="proyecto-sprite.html"><img src="img/p-sprite.jpg" alt="Publicidad de Sprite: un vaso congelado en una mano con guante"><div class="cap"><b>Sprite</b><span>Dirección de arte · 2026</span></div></a>
+<a class="tile" href="proyecto-cepita.html"><img src="img/p-cepita.jpg" alt="Publicidad de Cepita: una hoja verde entre hojas secas"><div class="cap"><b>Cepita</b><span>Dirección de arte · 2026</span></div></a>
+<a class="tile" href="proyecto-lays.html"><img src="img/p-lays.jpg" alt="Reversión de Lay’s Maxx: una persona saltando sobre papas fritas"><div class="cap"><b>Lay’s Maxx</b><span>Dirección de arte · Reversión</span></div></a>
+<a class="tile" href="proyecto-nike-air.html"><img src="img/p-nike.jpg" alt="Fotograma del video de Nike Air: un avión acrobático al atardecer"><div class="cap"><b>Nike Air</b><span>Redacción creativa · Video</span></div></a>
+<a class="tile" href="proyecto-tomates.html"><img src="img/p-packaging.jpg" alt="Lata de Tomates Peritas de Arcor rediseñada"><div class="cap"><b>Tomates Peritas</b><span>Packaging · Rediseño conceptual</span></div></a>
+<a class="tile" href="proyecto-whirlpool.html"><img src="img/p-whirlpool.jpg" alt="Rediseño del logo de Whirlpool"><div class="cap"><b>Whirlpool</b><span>Diseño gráfico · Rebranding</span></div></a>
+<a class="tile" href="proyecto-oktubre.html"><img src="img/p-oktubre.jpg" alt="Afiche tipográfico de Oktubre"><div class="cap"><b>Oktubre</b><span>Diseño gráfico · Afiche tipográfico</span></div></a>
+<a class="tile" href="proyecto-malvinas.html"><img src="img/p-malvinas.jpg" alt="Póster por el Día del Veterano y de los Caídos en la Guerra de Malvinas"><div class="cap"><b>Malvinas</b><span>Diseño gráfico · Póster para El Faro F.C.</span></div></a>
+<a class="tile" href="proyecto-bang-bang.html"><img src="img/p-bangbang.jpg" alt="Póster Bang Bang con figuras repetidas sobre fondo rosa"><div class="cap"><b>Bang Bang</b><span>Diseño gráfico · Póster pop</span></div></a>
+<a class="tile" href="proyecto-larzo.html"><img src="img/p-tarjetas.jpg" alt="Tarjetas de Larzo Accesorios sobre fondo de encaje"><div class="cap"><b>Larzo Accesorios</b><span>Diseño gráfico · Tarjetas</span></div></a>
+<a class="tile" href="proyecto-mundial.html"><img src="img/p-mundial.jpg" alt="Bandera argentina flameando entre la multitud"><div class="cap"><b>Mundial 2026</b><span>Fotografía · Serie</span></div></a>
+</div>
+<div style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; font-weight: 700; font-size: 16px; padding-top: 8px">
+<span>Publicidad · Diseño · Comunicación</span>
+<a href="https://www.instagram.com/Galeriadelara_" style="text-decoration: none">@Galeriadelara_ →</a>
+</div>
+</div>
+</body>
+</html>

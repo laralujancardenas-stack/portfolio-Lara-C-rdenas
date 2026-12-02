@@ -1,0 +1,21 @@
+PORTFOLIO DE LARA CARDENAS - SITIO WEB
+
+Como verlo
+1. Descomprimi la carpeta.
+2. Hace doble clic en index.html. Se abre en tu navegador.
+   (Necesita internet solo para cargar las tipografias de Google Fonts.)
+
+Paginas
+- index.html: portada
+- sobre-mi.html: presentacion y contacto
+- proyectos.html: grilla con los 11 proyectos (cada recuadro abre su pagina)
+- proyecto-*.html: una pagina por proyecto
+- contacto.html: cierre ("Gracias") y contacto
+- img/: todas las imagenes y el video de Nike Air
+
+Como cambiar textos
+- Abri cualquier .html con un editor de texto (Bloc de notas, VS Code) y edita el texto que ves entre las etiquetas.
+
+Como publicarlo gratis
+- GitHub Pages: subis el contenido de esta carpeta a un repositorio (index.html en la raiz) y activas Pages desde Settings.
+- Netlify Drop (app.netlify.com/drop): arrastras la carpeta completa y te da un link.
